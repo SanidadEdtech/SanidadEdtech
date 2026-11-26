@@ -32,6 +32,6 @@ Construyo mediante **AI-driven prototyping**: el diseño clínico y pedagógico 
 
 ## 📫 Dónde encontrarme
 
-[CV](https://sobremi.sanidadedtech.es) · [LinkedIn](https://www.linkedin.com/in/vera-l%C3%B3pez-15603625a/) · [SanidadEdTech](https://sanidadedtech.es) · Podcast *Botiquín de Emergencias*
+[CV](https://sobremi.sanidadedtech.es) · [LinkedIn](https://www.linkedin.com/in/veralopez-sanidadedtech/) · [SanidadEdTech](https://sanidadedtech.es) · Podcast *Botiquín de Emergencias*
 
 <sub>Materiales didácticos bajo licencia CC BY-NC 4.0 y herramientas bajo licencia MIT, salvo que se indique otra cosa.</sub>
