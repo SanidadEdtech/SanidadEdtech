@@ -11,8 +11,7 @@ Creo recursos digitales para la formación sanitaria y de emergencias: simulador
 | Proyecto | Qué es | Demo |
 |---|---|---|
 | [EmerNanda](https://github.com/SanidadEdtech/EnferNanda_SVAE) | Diagnósticos enfermeros NANDA priorizados por XABCDE para la formación en emergencias | [Abrir](https://emernanda.sanidadedtech.es/) |
-| [TriajeEdTech](https://github.com/SanidadEdtech/TriajeEdTech) | Simulador gamificado de triaje en incidentes con múltiples víctimas | — |
-| [Simulador START](https://github.com/SanidadEdtech/Triaje-IMV-Beta) | Triaje START paso a paso | — |
+| [TriajeEdTech](https://github.com/SanidadEdtech/TriajeEdTech) | Simulador gamificado de triaje START en incidentes con múltiples víctimas | [Abrir](https://triajestart.sanidadedtech.es/) |
 | [PLEGEM interactivo](https://github.com/SanidadEdtech/Plegem-Interactivo-) | El Plan Estatal General de Emergencias explicado de forma interactiva | [Abrir](https://plegem.sanidadedtech.es/) |
 | [Calculadora por RA](https://github.com/SanidadEdtech/Calculadora-notas-examenes-por-RA) | Notas por Resultados de Aprendizaje para docentes de FP | [Abrir](https://calculadorara.sanidadedtech.es/) |
 | [IA para profesores de FP](https://github.com/SanidadEdtech/Guia-IA-para-profesores-de-FP) | Guía interactiva de IA y pensamiento crítico para docentes | [Abrir](https://iaprofesores.sanidadedtech.es/) |
