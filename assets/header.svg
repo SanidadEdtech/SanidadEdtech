@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Vera López · SanidadEdTech">
+  <style>
+    .ecg{fill:none;stroke:#8FA3C6;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s ease-out .3s forwards}
+    .fade{opacity:0;animation:in 1s ease-out forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.5s}.d3{animation-delay:.9s}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes in{to{opacity:1}}
+  </style>
+  <defs><clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="1200" height="320" fill="#F7F3EE"/>
+  <!-- tricolor column -->
+  <rect x="0" y="0" width="22" height="320" fill="#8B302B"/>
+  <rect x="22" y="0" width="14" height="320" fill="#8FA3C6"/>
+  <rect x="36" y="0" width="8" height="320" fill="#5A1E1B"/>
+  </g>
+  <!-- heartbeat -->
+  <path class="ecg" d="M780 150 H860 l14 -10 l12 10 h20 l10 26 l16 -110 l16 128 l12 -44 h40 l16 -14 l18 14 H1160"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text class="fade d1" x="96" y="112" font-size="20" letter-spacing="6" fill="#8B302B">SANIDADEDTECH</text>
+    <text class="fade d2" x="94" y="182" font-size="64" fill="#5A1E1B">Vera López</text>
+  </g>
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <text class="fade d3" x="96" y="228" font-size="21" fill="#5A1E1B" opacity=".85">Enfermera de emergencias · Docente de FP · Doctoranda UMA</text>
+    <text class="fade d3" x="96" y="262" font-size="17" fill="#6F7F9C">Recursos digitales para la formación sanitaria y de emergencias</text>
+  </g>
+  <rect x="96" y="128" width="64" height="3" fill="#8FA3C6"/>
+</svg>
