@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<style>.f{opacity:0;animation:in .9s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dot{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>
+<circle class="dot" cx="48" cy="34" r="7" fill="#8B302B"/>
+<text x="66" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="4" font-weight="bold" fill="#5A1E1B">RIGHT NOW</text>
+<g class="f" style="animation-delay:0.2s"><rect x="40" y="70" width="350" height="170" rx="14" fill="#F7F3EE"/><rect x="40" y="70" width="6" height="170" fill="#8B302B"/>
+<text x="72" y="112" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3" font-weight="bold" fill="#8B302B">CLINICAL PRACTICE</text>
+<text x="72" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#5A1E1B">Nurse</text>
+<text x="72" y="190" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">Primary care and</text>
+<text x="72" y="214" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">prehospital emergencies</text></g><g class="f" style="animation-delay:0.55s"><rect x="420" y="70" width="350" height="170" rx="14" fill="#F7F3EE"/><rect x="420" y="70" width="6" height="170" fill="#8FA3C6"/>
+<text x="452" y="112" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3" font-weight="bold" fill="#5F7396">RESEARCHING</text>
+<text x="452" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#5A1E1B">PhD · UMA</text>
+<text x="452" y="190" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">Emergencies, code</text>
+<text x="452" y="214" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">and teaching</text></g><g class="f" style="animation-delay:0.8999999999999999s"><rect x="800" y="70" width="350" height="170" rx="14" fill="#F7F3EE"/><rect x="800" y="70" width="6" height="170" fill="#5A1E1B"/>
+<text x="832" y="112" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3" font-weight="bold" fill="#5A1E1B">LEARNING</text>
+<text x="832" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#5A1E1B">DAM · CESUR</text>
+<text x="832" y="190" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">Programming, databases and</text>
+<text x="832" y="214" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#5A1E1B" opacity=".8">multiplatform app development</text></g></svg>
