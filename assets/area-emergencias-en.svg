@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="130" viewBox="0 0 580 130">
+<defs><clipPath id="k"><rect width="580" height="130" rx="14"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="580" height="130" fill="#F7F3EE"/><rect width="10" height="130" fill="#8B302B"/>
+<text x="548" y="108" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="96" fill="#8B302B" opacity=".10">01</text></g>
+<text x="40" y="48" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="3" font-weight="bold" fill="#8B302B">AREA 01 · 6 RESOURCES</text>
+<text x="40" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#5A1E1B">Emergencies &amp; civil protection</text>
+<rect x="40" y="106" width="44" height="3" fill="#8FA3C6"/>
+</svg>

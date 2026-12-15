@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="290" viewBox="0 0 580 290">
+<defs><clipPath id="k"><rect width="580" height="290" rx="16"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="580" height="290" fill="#F7F3EE"/><rect width="580" height="10" fill="#8B302B"/>
+<text x="536" y="118" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="120" fill="#8B302B" opacity=".10">04</text></g>
+<rect x=".5" y=".5" width="579" height="289" rx="16" fill="none" stroke="#5A1E1B" stroke-opacity=".12"/>
+<text x="44" y="62" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#8B302B" font-weight="bold">GUIDE · PRIMARY CARE</text>
+<text x="44" y="116" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#5A1E1B">Pregnancy in PC</text>
+<rect x="44" y="132" width="48" height="3" fill="#8FA3C6"/>
+<text x="44" y="168" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#5A1E1B" opacity=".85">Interactive guide to pregnancy follow-up in</text><text x="44" y="196" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#5A1E1B" opacity=".85">primary care.</text>
+<text x="44" y="258" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8B302B" font-weight="bold">OPEN DEMO  →</text>
+</svg>
